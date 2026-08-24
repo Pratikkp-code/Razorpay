@@ -107,6 +107,14 @@ app.get('/api/spec', (req, res) => {
   }
 });
 
+const distPath = path.join(process.cwd(), "dist");
+
+app.use(express.static(distPath));
+
+app.get("*", (req, res) => {
+  res.sendFile(path.join(distPath, "index.html"));
+});
+
 app.listen(PORT, () => {
   console.log(`🚀 RazorGuard AI Backend running on http://localhost:${PORT}`);
   console.log(`🔒 Guardrail Gate active | Cap: ₹5,000 | Audit Logger ready`);
