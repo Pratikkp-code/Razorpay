@@ -1,0 +1,46 @@
+{
+  "name": "razorguard-ai-commerce",
+  "version": "1.0.0",
+  "description": "Bounded, Gated, Explainable Conversational AI Checkout with Razorpay Test Mode APIs",
+  "main": "dist/server/index.js",
+  "scripts": {
+    "dev:server": "tsx watch src/server/index.ts",
+    "dev:client": "vite",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "build": "tsc && vite build",
+    "start": "tsx src/server/index.ts",
+    "test:gate": "tsx src/server/testGate.ts"
+  },
+  "keywords": [
+    "razorpay",
+    "agentic-commerce",
+    "guardrails",
+    "audit-trail",
+    "ai-checkout"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "lucide-react": "^0.395.0",
+    "razorpay": "^2.9.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "uuid": "^10.0.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.14.9",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@types/uuid": "^10.0.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "concurrently": "^8.2.2",
+    "tsx": "^4.16.2",
+    "typescript": "^5.5.2",
+    "vite": "^5.3.2"
+  }
+}
